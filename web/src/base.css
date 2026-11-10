@@ -1,0 +1,126 @@
+/* Squadron's Cuivre values, from its src/app.css. Squadron pushes the current theme over the ones its API lists. */
+:root {
+  color-scheme: dark;
+  --accent: #e08a5b;
+  --accent-ink: #24120a;
+  --accent-link: #f0a57a;
+  --accent-soft: #f7c7aa;
+  --background: #8fb3d9;
+  --bg-app: #141110;
+  --bg-main: #1c1816;
+  --bg-sidebar: #171311;
+  --bg-tabs: #1e1a18;
+  --border: #2b2522;
+  --border-focus: #8e7a6e;
+  --del-bg: rgba(245, 158, 140, 0.1);
+  --del-line: #a7756c;
+  --err: #f59e8c;
+  --err-bg: #2b1a17;
+  --err-text: #f8bdb1;
+  --ink: #1a1513;
+  --mono: 'DM Mono', monospace;
+  --ok: #9ad6cb;
+  --ok-bg: rgba(154, 214, 203, 0.1);
+  --ok-line: #6e9e95;
+  --ok-text: #bfe7df;
+  --sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --surface-1: #221d1a;
+  --surface-2: #26211e;
+  --surface-3: #2e2724;
+  --surface-4: #332c28;
+  --surface-5: #433a35;
+  --text: #ede6e1;
+  --text-2: #d8cdc6;
+  --text-3: #cfc5be;
+  --text-dim: #a89c94;
+  --text-faint: #6e625b;
+  --text-muted: #b3a79f;
+  --text-strong: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg-main);
+  color: var(--text);
+  font: 400 13.5px/1.4 var(--sans);
+}
+
+#app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* ask() and message() from bridge.ts */
+dialog.ask {
+  max-width: 440px;
+  padding: 18px 20px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-main);
+  color: var(--text);
+}
+
+dialog.ask::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+dialog.ask h2 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+dialog.ask.error h2 {
+  color: var(--err-text);
+}
+
+dialog.ask p {
+  margin: 0 0 16px;
+  color: var(--text-3);
+  white-space: pre-wrap;
+}
+
+dialog.ask .buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+dialog.ask button {
+  height: 30px;
+  padding: 0 14px;
+  border-radius: 4px;
+  background: var(--surface-2);
+}
+
+dialog.ask button.primary {
+  background: var(--text);
+  color: var(--ink);
+  font-weight: 700;
+}

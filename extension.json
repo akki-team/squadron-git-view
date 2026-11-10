@@ -1,0 +1,25 @@
+{
+  "id": "git-view",
+  "version": "1.0.0",
+  "api": 1,
+  "name": { "en": "Git", "fr": "Git" },
+  "description": {
+    "en": "The branch graph, the files of each commit and branch switching, in the folder the agent works in.",
+    "fr": "Le graphe des branches, les fichiers de chaque commit et le changement de branche, dans le dossier de l’agent."
+  },
+  "wasm": "target/wasm32-wasip2/release/git_view.wasm",
+  "permissions": { "exec": ["git"] },
+  "contributes": {
+    "panels": [{ "id": "main", "title": { "en": "Git", "fr": "Git" }, "page": "panel/index.html" }],
+    "items": [
+      {
+        "slot": "agent.tools",
+        "id": "open",
+        "label": { "en": "Git", "fr": "Git" },
+        "hint": { "en": "Branches and commits · double-click a branch to switch to it", "fr": "Branches et commits · double-cliquez sur une branche pour y basculer" },
+        "icon": "branch",
+        "action": { "panel.open": "main" }
+      }
+    ]
+  }
+}

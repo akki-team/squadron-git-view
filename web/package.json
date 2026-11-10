@@ -1,0 +1,19 @@
+{
+  "name": "git-view-panel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@fontsource/dm-mono": "^5.3.0",
+    "@fontsource/dm-sans": "^5.3.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "diff": "^9.0.0",
+    "svelte": "^5.57.2",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.4",
+    "vitest": "*"
+  }
+}
