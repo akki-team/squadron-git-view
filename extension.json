@@ -1,11 +1,12 @@
 {
   "id": "git-view",
   "version": "1.0.0",
+  "squadron": ">=0.66.0",
   "api": 1,
   "name": { "en": "Git", "fr": "Git" },
   "description": {
-    "en": "The branch graph, the files of each commit and branch switching, in the folder the agent works in.",
-    "fr": "Le graphe des branches, les fichiers de chaque commit et le changement de branche, dans le dossier de l’agent."
+    "en": "The branch graph, the files of each commit and branch switching, in the folder the agent works in. Runs git in that folder.",
+    "fr": "Le graphe des branches, les fichiers de chaque commit et le changement de branche, dans le dossier de l’agent. Lance git dans ce dossier."
   },
   "wasm": "target/wasm32-wasip2/release/git_view.wasm",
   "permissions": { "exec": ["git"] },
